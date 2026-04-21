@@ -7,8 +7,8 @@ Este sistema se compone de dos repositorios independientes: `cubiko` (App iOS) y
 * Xcode y macOS
 * Servidor MySQL
 
-## 2. Instalación del Backend y Panel Admin (`cubito-admin`)
-* URL del repositorio: [Enlace a cubito-admin](https://github.com/Diego-Ivan/cubiko-admin)
+## 2. Instalación del Backend y Panel Admin (`cubiko-admin`)
+* URL del repositorio: [Enlace a cubiko-admin](https://github.com/Diego-Ivan/cubiko-admin)
 * Clonación y variables de entorno (`.env`).
 * Inicialización de la base de datos (Scripts SQL).
 * Ejecución del servidor API y entorno de pruebas (Jest).
